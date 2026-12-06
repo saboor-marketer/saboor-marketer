@@ -1,16 +1,13 @@
-## Hi there 👋
 
-<!--
-**saboor-marketer/saboor-marketer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there, I'm Abdul Saboor 👋
 
-Here are some ideas to get you started:
+### 🚀 Frontend Developer | Tech Enthusiast
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Currently learning: **Advanced Frontend Development, Git & GitHub**
+- 🎓 Certified in: **Git & GitHub Essentials Workshop by Tech IT Community**
+- 💬 Ask me about: **HTML, CSS, JavaScript, Bootstrap & Git**
+- 📫 Reach me at: **https://www.github.com/saboor-marketer or https://wwww.linkedin.com/in/abdulsabooryounas**
+
+---
+
+*Empowering through skills — Tech IT Community 💙💚*
