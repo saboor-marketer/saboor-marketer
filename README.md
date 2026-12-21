@@ -71,12 +71,12 @@ I've worked with brands and teams like **Corelyn · Progree · FlyRank AI · Cod
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=0d0d0d&title_color=c22908&icon_color=c22908&text_color=ffffff&ring_color=c22908" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=0d0d0d&title_color=c22908&text_color=ffffff" alt="Top languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=saboor-marketer&show_icons=true&hide_border=true&bg_color=0d0d0d&title_color=c22908&icon_color=c22908&text_color=ffffff&ring_color=c22908" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saboor-marketer&layout=compact&hide_border=true&bg_color=0d0d0d&title_color=c22908&text_color=ffffff" alt="Top languages" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com/?user=YOUR_USERNAME&hide_border=true&background=0D0D0D&ring=C22908&fire=C22908&currStreakLabel=C22908&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B8B8B" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com/?user=saboor-marketer&hide_border=true&background=0D0D0D&ring=C22908&fire=C22908&currStreakLabel=C22908&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B8B8B" alt="GitHub streak" />
 
 </div>
 
