@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:c22908&height=220&section=header&text=Abdul%20Saboor%20Younas&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Frontend%20AI%20Engineer&descSize=20&descAlignY=58&descColor=ffffff" width="100%" alt="header" />
 
-<a href="https://github.com/YOUR_USERNAME">
+<a href="https://github.com/saboor-marketer">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=C22908&center=true&vCenter=true&width=640&lines=Building+web+experiences+that+drive+real+impact;Modern+React+%C2%B7+Next.js+%C2%B7+AI+Integration;Founder+%26+CEO+%40+SKA+Community;Clean+UI.+Fast+load+times.+Zero+bloat." alt="Typing animation" />
 </a>
 
