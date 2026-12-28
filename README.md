@@ -70,14 +70,10 @@ I've worked with brands and teams like **Corelyn · Progree · FlyRank AI · Cod
 
 <p align="center">
   <a href="https://gitroll.io/profile/ue2mOZJRpxvcCqvWrouS4dA9ePEI3">
-    <img src="https://gitroll.io/api/badges/profiles/v1/ue2mOZJRpxvcCqvWrouS4dA9ePEI3?theme=ravishingrouge" alt="GitRoll Developer Profile" width="65%">
+    <img src="https://gitroll.io/api/badges/profiles/v1/ue2mOZJRpxvcCqvWrouS4dA9ePEI3?theme=retro" alt="GitRoll Developer Profile" width="65%">
   </a>
 </p>
 
-<p align="center">
-  💖 <i>Every debug gives me more power to enhance my frontend journey very excitingly!</i> 💖
-</p>
----
 
 ## 📊 GitHub Stats
 
