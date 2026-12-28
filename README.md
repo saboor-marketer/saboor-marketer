@@ -101,6 +101,8 @@ Not ready for a project yet? Welcome anyway. I share insights on **frontend engi
 [![Email](https://img.shields.io/badge/Email-Say_Hello-c22908?style=for-the-badge&logo=gmail&logoColor=white&labelColor=000000)](mailto:abdulsabooryounas@gmail.com)
 
 
+---
+
 
 ## 🐍 Contribution Activity
 
