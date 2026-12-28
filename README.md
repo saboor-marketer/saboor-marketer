@@ -70,7 +70,7 @@ I've worked with brands and teams like **Corelyn · Progree · FlyRank AI · Cod
 
 <p align="center">
   <a href="https://gitroll.io/profile/ue2mOZJRpxvcCqvWrouS4dA9ePEI3">
-    <img src="https://gitroll.io/api/badges/profiles/v1/ue2mOZJRpxvcCqvWrouS4dA9ePEI3?theme=danger red" alt="GitRoll Developer Profile" width="65%">
+    <img src="https://gitroll.io/api/badges/profiles/v1/ue2mOZJRpxvcCqvWrouS4dA9ePEI3?theme=red" alt="GitRoll Developer Profile" width="65%">
   </a>
 </p>
 
