@@ -103,7 +103,6 @@ Not ready for a project yet? Welcome anyway. I share insights on **frontend engi
 
 ---
 
-
 ## 🐍 Contribution Activity
 
 <div align="center">
@@ -112,11 +111,9 @@ Not ready for a project yet? Welcome anyway. I share insights on **frontend engi
 
 <br><br>
 
-
 ---
 
 <br/>
-
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:c22908,100:000000&height=120&section=footer" width="100%" alt="footer" />
 
